@@ -82,19 +82,25 @@
                     ">
 
                     <!-- KETERANGAN AKUN DEMO -->
-                    <div style="
-                        margin-top:15px;
-                        background: rgba(255,255,255,0.2);
-                        padding:10px;
-                        border-radius:12px;
-                        color:white;
-                        font-size:13px;
-                        text-align:center;
-                    ">
-                        <b>Akun Demo :</b><br>
-                        Admin : <b>sztaa</b> | Password : <b>szta1</b><br>
-                        Kasir : <b>viana</b> | Password : <b>kasir 1</b>
-                    </div>
+                   <br><br><br>
+                        <div class="alert" role="alert" style="
+                            background: rgba(255, 126, 179, 0.25);
+                            border: 1px solid #ff7eb3;
+                            color: #ff4d88;
+                            border-radius: 12px;
+                        ">
+                            <h6 class="mb-3"><strong>AKUN DEMO  :</strong></h6>
+
+                            <p class="mb-2"><strong>Admin:</strong><br>
+                               Username: sztaa<br>
+                               Password : szta1
+                            </p>
+
+                            <p class="mb-0"><strong>User:</strong><br>
+                               Username: viana<br>
+                               Password : kasir1
+                            </p>
+                        </div>
 
                 </div>
 
